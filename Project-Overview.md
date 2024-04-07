@@ -1,7 +1,18 @@
 # Overview</br>
 The IoT Sensor Data Monitoring and Visualization System project is a comprehensive solution designed to collect, manage, and visualize data from IoT sensors, particularly focusing on the Raspberry Pi platform. It encompasses several key components, including the establishment of communication protocols with sensors such as BME280, implementation of error handling, and creation of a database schema for storing sensor data efficiently. Additionally, the project involves setting up socket communication for real-time data exchange, integrating with Buildroot for streamlined deployment and compatibility, and developing a user-friendly interface for data visualization on the host machine. Bidirectional socket communication is established to facilitate commands or configuration changes between the Raspberry Pi and the host. The system will enable users to analyze real-time and historical data trends through graphs. Overall, the project aims to offer a robust solution for various IoT applications, ranging from environmental monitoring to industrial automation, with a focus on reliability, scalability, and ease of use.
 
-# Need Goals AND Motivation added: TBD</br>
+# Motivation: </br>
+This project addresses the increasing need for a comprehensive IoT sensor data monitoring and visualization system tailored for the Raspberry Pi platform. By providing efficient data collection, management, and visualization capabilities, the project aims to empower users across various sectors to make informed decisions based on accurate real-time and historical data insights.
+
+# Goals:
+1. Streamlined Data Collection: Implement efficient communication protocols and error handling mechanisms to streamline data collection from IoT sensors on the Raspberry Pi platform. </br>
+
+2. Real-time Visualization: Develop a user-friendly interface for real-time visualization of sensor data trends, facilitating quick insights and informed decision-making.</br>
+
+3. Scalability and Adaptability: Design the system to be scalable and adaptable, accommodating various IoT applications while ensuring reliability and ease of use.</br>
+
+Stretch goal:
+Incorporate inter-board communication capabilities to enable collaboration and data exchange between multiple Raspberry Pi units or other IoT devices within the network. This enhancement will enhance system flexibility and scalability, allowing for more extensive data collection and analysis across distributed sensor networks.
 # Block Diagram: </br>
 TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
 ![block diagram](block_diagram.png)
@@ -30,20 +41,16 @@ Leveraging RPI Database Setup Instructions learned from ECEN 5783's Project 3
 # Source Code Organization
 TBD: Modify the content below:
 
-Buildroot and database Repository will be hosted at KANIN REPO[TBD]
+Buildroot and database Repository will be hosted at: [ KANIN REPO ](https://github.com/cu-ecen-aeld/final-project-Kanin-McGuire)
 
-Sensor Application code will be hosted at THOMAS REPO
+Sensor Application code will be hosted at: [THOMAS REPO](https://github.com/cu-ecen-aeld/final-project-thra6614)
 
-We request X additional repositories for application Y and Z.
 
-ANY EXTRAS???????
 
 # Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
-
 ## Team project members:
 Kanin McGuire - Buildroot and UI/Desktop Support</br>
 Thomas Ramirez - Sensor Integration, Database I/O Setup</br>
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Schedule](https://github.com/users/thra6614/projects/3)
