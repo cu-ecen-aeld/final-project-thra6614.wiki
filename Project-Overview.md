@@ -14,43 +14,40 @@ This project addresses the increasing need for a comprehensive IoT sensor data m
 Stretch goal:
 Incorporate inter-board communication capabilities to enable collaboration and data exchange between multiple Raspberry Pi units or other IoT devices within the network. This enhancement will enhance system flexibility and scalability, allowing for more extensive data collection and analysis across distributed sensor networks.
 # Block Diagram: </br>
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+
 ![block diagram](block_diagram.png)
 
 # Target Build System
 Buildroot
 
 # Hardware Platform
-Raspberry Pi 3B+: 1 Borrowed, 1 Personally Sourced</br>
-BME 280: 1 Borrowed from a different final project, 1 Personally Sourced
+<br>Raspberry Pi 3B+: 1 Borrowed, 1 Personally Sourced</br>
+<br>BME 280: 1 Borrowed from a different final project, 1 Personally Sourced</br>
 
 # Open Source Projects Used
 N/A
 
 # Previously Discussed Content
-AESDSocket from Assignment 5</br>
-Buildroot from Assignment 4
+<br>AESDSocket from Assignment 5</br>
+<br>Buildroot from Assignment 4</br>
 
 # New Content
-Databases</br>
-Data Gathering with I2C
+<br>Databases</br>
+<br>Data Gathering with I2C</br>
 
 # Shared Material
 Leveraging RPI Database Setup Instructions learned from ECEN 5783's Project 3
 
 # Source Code Organization
-TBD: Modify the content below:
 
 Buildroot and database Repository will be hosted at: [ KANIN REPO ](https://github.com/cu-ecen-aeld/final-project-Kanin-McGuire)
 
 Sensor Application code will be hosted at: [THOMAS REPO](https://github.com/cu-ecen-aeld/final-project-thra6614)
 
-
-
 # Group Overview
 ## Team project members:
-Kanin McGuire - Buildroot and UI/Desktop Support</br>
-Thomas Ramirez - Sensor Integration, Database I/O Setup</br>
+<br>Kanin McGuire - Buildroot and UI/Desktop Support</br>
+<br>Thomas Ramirez - Sensor Integration, Database I/O Setup</br>
 
 # Schedule Page
 [Schedule](https://github.com/users/thra6614/projects/3)
