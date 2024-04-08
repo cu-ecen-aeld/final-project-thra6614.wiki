@@ -21,18 +21,18 @@ Incorporate inter-board communication capabilities to enable collaboration and d
 Buildroot
 
 # Hardware Platform
-<br>Raspberry Pi 3B+: 1 Borrowed, 1 Personally Sourced</br>
+Raspberry Pi 3B+: 1 Borrowed, 1 Personally Sourced</br>
 <br>BME 280: 1 Borrowed from a different final project, 1 Personally Sourced</br>
 
 # Open Source Projects Used
 N/A
 
 # Previously Discussed Content
-<br>AESDSocket from Assignment 5</br>
+AESDSocket from Assignment 5</br>
 <br>Buildroot from Assignment 4</br>
 
 # New Content
-<br>Databases</br>
+Databases</br>
 <br>Data Gathering with I2C</br>
 
 # Shared Material
@@ -46,7 +46,7 @@ Sensor Application code will be hosted at: [THOMAS REPO](https://github.com/cu-e
 
 # Group Overview
 ## Team project members:
-<br>Kanin McGuire - Buildroot and UI/Desktop Support</br>
+Kanin McGuire - Buildroot and UI/Desktop Support</br>
 <br>Thomas Ramirez - Sensor Integration, Database I/O Setup</br>
 
 # Schedule Page
