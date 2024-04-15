@@ -1,5 +1,5 @@
 # Overview</br>
-The IoT Sensor Data Monitoring and Visualization System project is a comprehensive solution designed to collect, manage, and visualize data from IoT sensors, particularly focusing on the Raspberry Pi platform. It encompasses several key components, including the establishment of communication protocols with sensors such as BME280, implementation of error handling, and creation of a database schema for storing sensor data efficiently. Additionally, the project involves setting up socket communication for real-time data exchange, integrating with Buildroot for streamlined deployment and compatibility, and developing a user-friendly interface for data visualization on the host machine. Bidirectional socket communication is established to facilitate commands or configuration changes between the Raspberry Pi and the host. The system will enable users to analyze real-time and historical data trends through graphs. Overall, the project aims to offer a robust solution for various IoT applications, ranging from environmental monitoring to industrial automation, with a focus on reliability, scalability, and ease of use.
+The IoT Sensor Data Monitoring and Visualization System project is a comprehensive solution designed to collect, manage, and visualize data from IoT sensors, particularly focusing on the Raspberry Pi platform. It encompasses several key components, including the establishment of communication protocols with sensors such as BME280, implementation of error handling, and creation of a database schema for storing sensor data efficiently. Additionally, the project involves setting up socket communication for real-time data exchange, integrating with Buildroot for streamlined deployment and compatibility, and developing a user-friendly interface for data visualization on a local host machine. Bidirectional socket communication is established to facilitate commands or configuration changes between the Raspberry Pi and the host. The system will enable users to analyze real-time and historical data trends through graphs. Overall, the project aims to offer a robust solution for various IoT applications, ranging from environmental monitoring to industrial automation, with a focus on reliability, scalability, and ease of use.
 
 # Motivation: </br>
 This project addresses the increasing need for a comprehensive IoT sensor data monitoring and visualization system tailored for the Raspberry Pi platform. By providing efficient data collection, management, and visualization capabilities, the project aims to empower users across various sectors to make informed decisions based on accurate real-time and historical data insights.
@@ -40,9 +40,9 @@ Leveraging RPI Database Setup Instructions learned from ECEN 5783's Project 3
 
 # Source Code Organization
 
-Buildroot and database Repository will be hosted at: [ KANIN REPO ](https://github.com/cu-ecen-aeld/final-project-Kanin-McGuire)
+Buildroot and database Repository will be hosted in: [KANIN'S REPO](https://github.com/cu-ecen-aeld/final-project-Kanin-McGuire)
 
-Sensor Application code will be hosted at: [THOMAS REPO](https://github.com/cu-ecen-aeld/final-project-thra6614)
+Sensor Application code will be hosted in: [TOMMY'S REPO](https://github.com/cu-ecen-aeld/final-project-thra6614)
 
 # Group Overview
 ## Team project members:
