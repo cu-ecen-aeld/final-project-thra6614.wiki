@@ -25,7 +25,9 @@ Raspberry Pi 3B+: 1 Borrowed, 1 Personally Sourced</br>
 <br>BME 280: 1 Borrowed from a different final project, 1 Personally Sourced</br>
 
 # Open Source Projects Used
-N/A
+I2C driver buildroot setup: [link](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints) </br>
+<br>I2C bme280 info: [link](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Custom-I2C-Kernel-Driver-Overview)</br>
+<br>I2C driver code: [link](https://github.com/cu-ecen-aeld/final-project-ritikar97)</br>
 
 # Previously Discussed Content
 AESDSocket from Assignment 5</br>
