@@ -56,4 +56,4 @@ Kanin McGuire - Buildroot and UI/Desktop Support</br>
 
 # Final Project Demo Video Page
 [Kanin McGuire](https://github.com/cu-ecen-aeld/final-project-Kanin-McGuire/wiki/Kanin's-Final-Project-Video)</br>
-<br>[Tommy Ramirez](https://github.com/cu-ecen-aeld/final-project-Kanin-McGuire/wiki/Kanin's-Final-Project-Video)</br>
+<br>[Tommy Ramirez](https://drive.google.com/file/d/1bXtGRX7xLZMXPtIuwq4p4ZW6mePI8F9w/view?usp=sharing)</br>
